@@ -6,8 +6,44 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		818A18F62F69093400BC6227 /* GoldPrice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18EB2F69093300BC6227 /* GoldPrice.swift */; };
+		818A18F72F69093400BC6227 /* GoldPriceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18EE2F69093300BC6227 /* GoldPriceService.swift */; };
+		818A18F82F69093400BC6227 /* GoldPriceHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18EC2F69093300BC6227 /* GoldPriceHistory.swift */; };
+		818A18F92F69093400BC6227 /* GoldPriceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18F02F69093300BC6227 /* GoldPriceViewModel.swift */; };
+		818A18FA2F69093400BC6227 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18F22F69093300BC6227 /* ContentView.swift */; };
+		818A18FB2F69093400BC6227 /* GoldTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18E92F69093300BC6227 /* GoldTrackerApp.swift */; };
+		818A18FC2F69093400BC6227 /* PriceChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18F32F69093300BC6227 /* PriceChartView.swift */; };
+		818A18FD2F69093400BC6227 /* PriceHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18F42F69093300BC6227 /* PriceHeaderView.swift */; };
+		818A18FE2F69093400BC6227 /* FeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A18FF2F69093400BC6227 /* FeedbackView.swift */; };
+		818A19092F69100000BC6227 /* GoldPricePointTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A19082F69100000BC6227 /* GoldPricePointTests.swift */; };
+		818A190B2F69100000BC6227 /* GoldPriceViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A190A2F69100000BC6227 /* GoldPriceViewModelTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		818A190C2F69100000BC6227 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 818A18D32F6908BA00BC6227 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 818A18DA2F6908BA00BC6227;
+			remoteInfo = GoldTracker;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		818A18DB2F6908BA00BC6227 /* GoldTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoldTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		818A18E92F69093300BC6227 /* GoldTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldTrackerApp.swift; sourceTree = "<group>"; };
+		818A18EB2F69093300BC6227 /* GoldPrice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldPrice.swift; sourceTree = "<group>"; };
+		818A18EC2F69093300BC6227 /* GoldPriceHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldPriceHistory.swift; sourceTree = "<group>"; };
+		818A18EE2F69093300BC6227 /* GoldPriceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldPriceService.swift; sourceTree = "<group>"; };
+		818A18F02F69093300BC6227 /* GoldPriceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldPriceViewModel.swift; sourceTree = "<group>"; };
+		818A18F22F69093300BC6227 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		818A18F32F69093300BC6227 /* PriceChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceChartView.swift; sourceTree = "<group>"; };
+		818A18F42F69093300BC6227 /* PriceHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceHeaderView.swift; sourceTree = "<group>"; };
+		818A18FF2F69093400BC6227 /* FeedbackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackView.swift; sourceTree = "<group>"; };
+		818A19002F69100000BC6227 /* GoldTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoldTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		818A19082F69100000BC6227 /* GoldPricePointTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldPricePointTests.swift; sourceTree = "<group>"; };
+		818A190A2F69100000BC6227 /* GoldPriceViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldPriceViewModelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,15 +70,75 @@
 			children = (
 				818A18DD2F6908BA00BC6227 /* GoldTracker */,
 				818A18DC2F6908BA00BC6227 /* Products */,
+				818A18EA2F69093300BC6227 /* App */,
+				818A18ED2F69093300BC6227 /* Models */,
+				818A18EF2F69093300BC6227 /* Services */,
+				818A18F12F69093300BC6227 /* ViewModels */,
+				818A18F52F69093300BC6227 /* Views */,
+				818A19072F69100000BC6227 /* GoldTrackerTests */,
 			);
+			sourceTree = "<group>";
+		};
+		818A19072F69100000BC6227 /* GoldTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				818A19082F69100000BC6227 /* GoldPricePointTests.swift */,
+				818A190A2F69100000BC6227 /* GoldPriceViewModelTests.swift */,
+			);
+			path = GoldTrackerTests;
 			sourceTree = "<group>";
 		};
 		818A18DC2F6908BA00BC6227 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				818A18DB2F6908BA00BC6227 /* GoldTracker.app */,
+				818A19002F69100000BC6227 /* GoldTrackerTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		818A18EA2F69093300BC6227 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				818A18E92F69093300BC6227 /* GoldTrackerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		818A18ED2F69093300BC6227 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				818A18EB2F69093300BC6227 /* GoldPrice.swift */,
+				818A18EC2F69093300BC6227 /* GoldPriceHistory.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		818A18EF2F69093300BC6227 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				818A18EE2F69093300BC6227 /* GoldPriceService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		818A18F12F69093300BC6227 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				818A18F02F69093300BC6227 /* GoldPriceViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		818A18F52F69093300BC6227 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				818A18F22F69093300BC6227 /* ContentView.swift */,
+				818A18FF2F69093400BC6227 /* FeedbackView.swift */,
+				818A18F32F69093300BC6227 /* PriceChartView.swift */,
+				818A18F42F69093300BC6227 /* PriceHeaderView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -69,6 +165,23 @@
 			productName = GoldTracker;
 			productReference = 818A18DB2F6908BA00BC6227 /* GoldTracker.app */;
 			productType = "com.apple.product-type.application";
+		};
+		818A19012F69100000BC6227 /* GoldTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 818A19042F69100000BC6227 /* Build configuration list for PBXNativeTarget "GoldTrackerTests" */;
+			buildPhases = (
+				818A19022F69100000BC6227 /* Sources */,
+				818A19032F69100000BC6227 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				818A190D2F69100000BC6227 /* PBXTargetDependency */,
+			);
+			name = GoldTrackerTests;
+			productName = GoldTrackerTests;
+			productReference = 818A19002F69100000BC6227 /* GoldTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -100,9 +213,32 @@
 			projectRoot = "";
 			targets = (
 				818A18DA2F6908BA00BC6227 /* GoldTracker */,
+				818A19012F69100000BC6227 /* GoldTrackerTests */,
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXFrameworksBuildPhase section (Tests) */
+		818A19032F69100000BC6227 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section (Tests) */
+
+/* Begin PBXSourcesBuildPhase section (Tests) */
+		818A19022F69100000BC6227 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				818A19092F69100000BC6227 /* GoldPricePointTests.swift in Sources */,
+				818A190B2F69100000BC6227 /* GoldPriceViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section (Tests) */
 
 /* Begin PBXResourcesBuildPhase section */
 		818A18D92F6908BA00BC6227 /* Resources */ = {
@@ -119,10 +255,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				818A18F62F69093400BC6227 /* GoldPrice.swift in Sources */,
+				818A18F72F69093400BC6227 /* GoldPriceService.swift in Sources */,
+				818A18F82F69093400BC6227 /* GoldPriceHistory.swift in Sources */,
+				818A18F92F69093400BC6227 /* GoldPriceViewModel.swift in Sources */,
+				818A18FA2F69093400BC6227 /* ContentView.swift in Sources */,
+				818A18FB2F69093400BC6227 /* GoldTrackerApp.swift in Sources */,
+				818A18FC2F69093400BC6227 /* PriceChartView.swift in Sources */,
+				818A18FD2F69093400BC6227 /* PriceHeaderView.swift in Sources */,
+				818A18FE2F69093400BC6227 /* FeedbackView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		818A190D2F69100000BC6227 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 818A18DA2F6908BA00BC6227 /* GoldTracker */;
+			targetProxy = 818A190C2F69100000BC6227 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		818A18E42F6908BB00BC6227 /* Debug */ = {
@@ -246,6 +399,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26BY72SU7G;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -288,6 +442,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26BY72SU7G;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
@@ -323,6 +478,50 @@
 			};
 			name = Release;
 		};
+		818A19052F69100000BC6227 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26BY72SU7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zhangqing.com.GoldTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphonesimulator;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoldTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoldTracker";
+			};
+			name = Debug;
+		};
+		818A19062F69100000BC6227 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26BY72SU7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = zhangqing.com.GoldTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphonesimulator;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GoldTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GoldTracker";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -340,6 +539,15 @@
 			buildConfigurations = (
 				818A18E72F6908BB00BC6227 /* Debug */,
 				818A18E82F6908BB00BC6227 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		818A19042F69100000BC6227 /* Build configuration list for PBXNativeTarget "GoldTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				818A19052F69100000BC6227 /* Debug */,
+				818A19062F69100000BC6227 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
